@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="AI For Me：把 AI 信息提纯成可执行的财富机会地图。" />
+  <title>AI For Me｜为我而生的 AI 时代</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <header class="site-header" id="top">
+    <a class="brand" href="#home" aria-label="AI For Me 首页">
+      <span class="brand-mark">A</span>
+      <span><strong>AI For Me</strong><small>AI 机会提纯器</small></span>
+    </a>
+    <nav class="main-nav" aria-label="主导航">
+      <a href="#opportunities">机会</a>
+      <a href="#deep">深访</a>
+      <a href="#cities">城市</a>
+      <a href="#learn">学习</a>
+      <a href="#validator">验证</a>
+      <a href="#qa">产品宪法</a>
+    </nav>
+    <div class="header-actions">
+      <button class="ghost-button" id="themeToggle" type="button">切换夜间</button>
+      <a class="primary-button small" href="#opportunities">开始看线索</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow">Public Redacted MVP · GitHub Pages Ready</div>
+        <h1>为我而生的 AI 时代，<br/>也应该有一张给普通人的机会地图。</h1>
+        <p class="hero-subtitle">不是焦虑资讯站，不是割韭菜导航站。这里把分散的 AI 机会、官方入口、深度访谈、城市活动和学习路径，提纯成可以立即行动的线索。</p>
+        <div class="hero-actions">
+          <a class="primary-button" href="#opportunities">浏览机会流</a>
+          <a class="secondary-button" href="#validator">生成 7 天验证计划</a>
+        </div>
+        <div class="trust-strip" id="trustStrip"></div>
+      </div>
+      <aside class="hero-panel" aria-label="今日仪表盘">
+        <div class="panel-header"><span>Today Signal</span><strong id="todayDate">2026.06.19</strong></div>
+        <div class="signal-meter">
+          <div class="meter-core"><span id="heroScore">92</span><small>机会分</small></div>
+          <div class="meter-text"><strong>优先看：可交付、可验证、可回源。</strong><p>先问谁付钱，再问我能交付什么，最后问 7 天内怎么验证。</p></div>
+        </div>
+        <div class="hero-mini-grid" id="heroMiniGrid"></div>
+      </aside>
+    </section>
+
+    <section class="section manifesto" id="manifesto">
+      <div class="section-heading">
+        <span class="eyebrow">Product Manifesto</span>
+        <h2>产品不是为了“信息更多”，而是为了让用户更有底气。</h2>
+        <p>根据 150 题问卷与答题卡，第一版网站被收敛成六个核心原则。</p>
+      </div>
+      <div class="principle-grid" id="principleGrid"></div>
+    </section>
+
+    <section class="section dashboard" id="opportunities">
+      <div class="section-heading split">
+        <div>
+          <span class="eyebrow">Opportunity Feed</span>
+          <h2>财富线索信息流</h2>
+          <p>每条线索都要有来源、付款人、交付物、7 天动作、风险和反方证据。</p>
+        </div>
+        <div class="stat-stack" id="statStack"></div>
+      </div>
+      <div class="filters" role="search">
+        <label class="search-box"><span>搜索</span><input id="searchInput" type="search" placeholder="搜索：PPT、黑客松、Dify、城市、第一笔收入…" /></label>
+        <select id="categoryFilter" aria-label="按类别筛选"><option value="all">全部类别</option></select>
+        <select id="levelFilter" aria-label="按信源等级筛选"><option value="all">全部信源</option></select>
+        <select id="stageFilter" aria-label="按阶段筛选"><option value="all">全部阶段</option></select>
+        <button class="ghost-button" id="resetFilters" type="button">重置</button>
+      </div>
+      <div class="card-grid" id="opportunityGrid"></div>
+    </section>
+
+    <section class="section source-rules" id="rules">
+      <div class="section-heading">
+        <span class="eyebrow">Source System</span>
+        <h2>信源分级：把“听起来很热闹”还原成“到底可不可信”。</h2>
+      </div>
+      <div class="rules-grid" id="sourceRules"></div>
+    </section>
+
+    <section class="section deep" id="deep">
+      <div class="section-heading split">
+        <div>
+          <span class="eyebrow">Interview Mining</span>
+          <h2>深访矿脉 / 财富线索深读</h2>
+          <p>深访不做饭圈，不做崇拜，只提炼：一句话结论、付款信号、不可复制条件和第一行动。</p>
+        </div>
+        <a class="secondary-button" href="#qa" data-section-jump="F">查看对应 Q051-Q060</a>
+      </div>
+      <div class="deep-layout">
+        <div class="deep-card large">
+          <span class="badge">模板</span>
+          <h3>一场 60 分钟访谈，最终只沉淀成 8 个字段</h3>
+          <ul class="check-list">
+            <li>一句话结论：这个人真正验证了什么？</li>
+            <li>付款信号：谁付钱、为什么付钱、付给谁？</li>
+            <li>可复制机会：普通人能迁移的部分。</li>
+            <li>不可复制条件：资源、时代窗口、个人能力差异。</li>
+            <li>第一行动：7 天内最小验证动作。</li>
+            <li>反方证据：这个案例可能为什么不成立。</li>
+          </ul>
+        </div>
+        <div class="deep-card timeline" id="deepTimeline"></div>
+      </div>
+    </section>
+
+    <section class="section city-section" id="cities">
+      <div class="section-heading split">
+        <div>
+          <span class="eyebrow">City Map</span>
+          <h2>同城 AI 学习与机会地图</h2>
+          <p>第一版只做地图感和入口，不承诺背书；所有活动、社群、队友连接都要提示安全与自行甄别。</p>
+        </div>
+        <a class="secondary-button" href="#qa" data-section-jump="G">查看对应 Q061-Q070</a>
+      </div>
+      <div class="city-layout">
+        <div class="map-card" id="cityMap" aria-label="城市机会地图"></div>
+        <div class="city-list" id="cityList"></div>
+      </div>
+    </section>
+
+    <section class="section learn" id="learn">
+      <div class="section-heading split">
+        <div>
+          <span class="eyebrow">7-Day AI Native Starter</span>
+          <h2>AI 学习不是收藏链接，而是把学习接到机会。</h2>
+          <p>小白路线默认以“做出作品、拿到反馈、验证付款”为终点。</p>
+        </div>
+        <a class="secondary-button" href="#qa" data-section-jump="H">查看对应 Q071-Q080</a>
+      </div>
+      <div class="learning-roadmap" id="learningRoadmap"></div>
+    </section>
+
+    <section class="section validator" id="validator">
+      <div class="section-heading">
+        <span class="eyebrow">Validation Lab</span>
+        <h2>我想做这个：生成 7 天验证计划</h2>
+        <p>这是静态版本地生成器，不上传任何数据。它会根据你选择的线索，生成最小验证路径。</p>
+      </div>
+      <div class="validator-layout">
+        <form class="validator-form" id="validatorForm">
+          <label>选择线索<select id="leadSelect"></select></label>
+          <label>我的可用时间<select id="timeBudget"><option>每天 30 分钟</option><option>每天 1 小时</option><option>每天 2 小时</option><option>周末集中做</option></select></label>
+          <label>我的基础<select id="skillBase"><option>完全小白</option><option>会一点 AI 工具</option><option>会设计/剪辑</option><option>会编程/自动化</option><option>已有客户资源</option></select></label>
+          <label>预算<select id="budget"><option>0 元</option><option>100 元以内</option><option>500 元以内</option><option>1000 元以内</option></select></label>
+          <button class="primary-button" type="submit">生成计划</button>
+        </form>
+        <article class="plan-output" id="planOutput"></article>
+      </div>
+    </section>
+
+    <section class="section qa" id="qa">
+      <div class="section-heading split">
+        <div>
+          <span class="eyebrow">Product Constitution</span>
+          <h2>150 题产品宪法：问题 ↔ 公开版回答</h2>
+          <p>这里保留题号对应关系，回答为公开脱敏版，避免泄露个人经历、联系方式和未公开细节。</p>
+        </div>
+        <button class="ghost-button" id="expandAllQa" type="button">展开 / 收起全部</button>
+      </div>
+      <div class="qa-controls">
+        <input id="qaSearch" type="search" placeholder="搜索题号、模块、关键词：信源、城市、学习、商业化…" />
+        <div class="section-pills" id="sectionPills"></div>
+      </div>
+      <div class="qa-list" id="qaList"></div>
+    </section>
+
+    <section class="section submit" id="submit">
+      <div class="submit-card">
+        <div>
+          <span class="eyebrow">Community Submission</span>
+          <h2>提交线索，但先过三道门。</h2>
+          <p>有没有来源链接？有没有付款人？有没有风险和反方证据？如果没有，就先进入灵感池。</p>
+        </div>
+        <a class="primary-button" href="https://github.com/" target="_blank" rel="noreferrer">用 GitHub Issues 做投稿入口</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div><strong>AI For Me</strong><span>公开脱敏 MVP · 默认无登录 · 无付费收款 · 可直接部署到 GitHub Pages</span></div>
+    <a href="#top">回到顶部 ↑</a>
+  </footer>
+
+  <dialog id="leadModal" class="lead-modal">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭">×</button>
+    <div id="modalContent"></div>
+  </dialog>
+
+  <script src="data/app-data.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
